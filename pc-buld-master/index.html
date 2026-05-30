@@ -1,0 +1,198 @@
+\<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Build Master | Покрокова Інструкція</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Exo+2:wght@300;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --neon-green: #39ff14;
+            --neon-blue: #00f3ff;
+            --neon-purple: #bc13fe;
+            --neon-orange: #ff6000;
+            --dark-bg: #0a0a0c;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: 'Exo 2', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, .navbar-brand {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .navbar {
+            background: rgba(10, 10, 12, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .text-neon { color: var(--neon-blue); text-shadow: 0 0 10px var(--neon-blue); }
+        .text-green { color: var(--neon-green); text-shadow: 0 0 10px var(--neon-green); }
+        .text-blue { color: var(--neon-blue); text-shadow: 0 0 10px var(--neon-blue); }
+        .text-purple { color: var(--neon-purple); text-shadow: 0 0 10px var(--neon-purple); }
+        .text-orange { color: var(--neon-orange); text-shadow: 0 0 10px var(--neon-orange); }
+
+        .hero {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(10,10,12,0.85), rgba(10,10,12,0.85));
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 56px;
+        }
+
+        .glitch {
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px var(--neon-purple), -2px -2px var(--neon-blue);
+        }
+
+        .step-section {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .step-num {
+            font-size: 4.5rem;
+            font-weight: 700;
+            opacity: 0.15;
+            font-family: 'Orbitron';
+            line-height: 1;
+        }
+
+        .section-title { font-weight: 700; margin-bottom: 1.5rem; }
+
+        .glow-border-green { border: 2px solid var(--neon-green); box-shadow: 0 0 20px rgba(57, 255, 20, 0.25); }
+        .glow-border-blue { border: 2px solid var(--neon-blue); box-shadow: 0 0 20px rgba(0, 243, 255, 0.25); }
+        .glow-border-purple { border: 2px solid var(--neon-purple); box-shadow: 0 0 20px rgba(188, 19, 254, 0.25); }
+        .glow-border-orange { border: 2px solid var(--neon-orange); box-shadow: 0 0 20px rgba(255, 96, 0, 0.25); }
+
+        .alert-tech, .alert-warning-tech {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 15px;
+            border-left: 4px solid var(--neon-blue);
+            margin-top: 20px;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+        .alert-warning-tech { border-left-color: var(--neon-orange); }
+        
+        p, li { font-size: 1.05rem; color: #cbd5e1; }
+        strong { color: #fff; }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">HARDWARE<span class="text-neon">EXPERT</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#cpu">CPU</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cooling">Охолодження</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#psu">БЖ та Плата</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gpu">GPU</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container text-center" data-aos="zoom-in">
+            <h1 class="glitch">ULTIMATE PC BUILD</h1>
+            <p class="lead text-uppercase">Повна покрокова інструкція — від першого гвинта до запуску</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="cpu" class="step-section" data-aos="fade-right">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="step-num">01</div>
+                    <h2 class="section-title text-green">Встановлення процесора (CPU)</h2>
+                    <p>Вся перша частина збірки робиться ще до того, як материнська плата опиниться в корпусі. Покладіть плату прямо на її рідну картонную коробку. Відкрийте металевий притискний важіль на сокеті материнської плати.</p>
+                    <p>Візьміть процесор пальцями за бокові грані. Ні в якому разі не торкайтеся контактних ніжок або серцевини на звороті. Знайдіть маленький золотий трикутник на кутку процесора і такий самий трикутник на кутку сокета плати. Вони мають збігатися.</p>
+                    <p>Акуратно, вертикально вниз опустіть процесор у сокет. Він має сісти під власною вагою. Опустіть та зафіксуйте металевий важіль назад. Чорна пластикова захисна заглушка сокета при цьому відлетить сама — це нормально, просто заберіть її.</p>
+                    <div class="alert-warning-tech">УВАГА: Не тисніть на процесор! Якщо він не заходить до кінця, негайно зупиніться і перевірте орієнтацію ключа, щоб не погнути контакти.</div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="проц.jpg" class="img-fluid rounded-4 glow-border-green" alt="Процесор">
+                </div>
+            </div>
+        </section>
+
+        <section id="cooling" class="step-section" data-aos="fade-left">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="step-num">02</div>
+                    <h2 class="section-title text-blue">Охолодження та Оперативна пам'ять</h2>
+                    <p>Перед монтажем кулера поставте оперативну пам'ять (ОЗУ). Відкрийте засувки на слотах пам'яті (зазвичай потрібні 2-й та 4-й слоти від процесора). Зорієнтуйте планку так, щоб виріз на контактах збігався з перегородкою всередині слота, і рівномірно натисніть з обох боків до клацання.</p>
+                    <p>Тепер охолодження. Якщо на підошві кулера немає заводського шару пасти, нанесіть краплю термопасти розміром з велику горошину точно в центр кришки процесора. Багато мазати не треба — вона має лише заповнити мікротріщини.</p>
+                    <p>Встановіть кулер на процесор. Якщо він кріпиться гвинтами — затягуйте їх хрест-нахрест (по черзі кожен кут), щоб паста розійшлася рівномірно. Обов'язково підключіть кабель вентилятора до роз'єму <strong>CPU_FAN</strong> на платі.</p>
+                    <div class="alert-tech">Порада: Обов'язково зніміть прозору захисну плівку з підошви кулера перед встановленням! Це найчастіша помилка новачків.</div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="Gemini_Generated_Image_mbgpp1mbgpp1mbgp.png" class="img-fluid rounded-4 glow-border-blue" alt="Охолодження">
+                </div>
+            </div>
+        </section>
+
+        <section id="psu" class="step-section" data-aos="fade-right">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="step-num">03</div>
+                    <h2 class="section-title text-purple">Блок живлення та Монтаж у корпус</h2>
+                    <p>Встановіть блок живлення у корпус (зазвичай у нижню частину) вентилятором донизу, щоб він брав холодне повітря знизу через пиловий фільтр. Закріпіть його 4 гвинтами зі зворотної сторони корпусу.</p>
+                    <p>Встановіть заглушку портів плати в задню стінку корпусу, якщо вона не закріплена на платі з заводу. Обережно перенесіть материнську плату в корпус та прикрутіть її до металевих стійок.</p>
+                    <p>Тепер підключіть основні дроти: найтовстіший кабель живлення плати (24-pin) праворуч та кабель живлення процесора (CPU 4+4 pin) у верхній лівий кут плати. Також підключіть тонкі дроти передньої панелі корпусу (Power SW, Reset, USB, Audio) до нижньої частини плати за інструкцією до неї.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="Gemini_Generated_Image_es55e3es55e3es55.png" class="img-fluid rounded-4 glow-border-purple" alt="Блок живлення">
+                </div>
+            </div>
+        </section>
+
+        <section id="gpu" class="step-section" data-aos="fade-left">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="step-num">04</div>
+                    <h2 class="section-title text-orange">Відеокарта (GPU) та Запуск</h2>
+                    <p>На задній стінці корпусу відкрутіть або виламайте металеві заглушки навпроти верхнього довгого слота PCIe x16 на материнській платі. Відкрийте пластиковий фіксатор на самому слоті (відігніть його вбік або вниз).</p>
+                    <p>Рівно вставте відеокарту в слот і плавно натисніть, поки фіксатор не клацне назад, надійно затиснувши карту. Прикрутіть металеву планку відеокарти гвинтами до корпусу, щоб вона не провисала під своєю вагою.</p>
+                    <p>Обов'язково підключіть кабелі додаткового живлення від БЖ з написом <strong>PCI-E</strong> (6+2 pin) у роз'єми на боці відеокарти. Після цього можна закривати кришку, вмикати тумблер БЖ у положення "I", підключати монітор саме до відеокарти та тиснути кнопку ввімкнення на корпусі!</p>
+                    <div class="alert-warning-tech">Увага: Переконайтеся, що засувка на слоті материнської плати чітко клацнула, а відеокарта сіла рівно без перекосів.</div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?q=80&w=1000" class="img-fluid rounded-4 glow-border-orange" alt="Відеокарта">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+   
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+
+</html>
