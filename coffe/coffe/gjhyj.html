@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кав'ярня Coffee Shop</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&family=Nunito:wght@400;700&family=Exo+2:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__inner">
+    <nav class="nav">
+      <a href="#home">Головна</a>
+      <a href="#about">Про нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#booking">Бронювання</a>
+    </nav>
+    <a class="logo" href="#home"><img data-img="logo" alt="Coffee Shop"></a>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <img class="hero__bg" data-img="top-img" alt="">
+    <div class="hero__content">
+      <div class="hero__box">
+        <h1>Насолоджуйтеся ранковою кавою</h1>
+        <p>Каву готують шляхом першого обсмажування зелених кавових зерен на гарячому вугіллі в жаровні.</p>
+        <a class="btn" href="#menu">Спробувати</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <article class="feature reveal">
+      <h3><span>01</span>Найкращий смак кави</h3>
+      <div class="pic"><img data-img="coffee-11" alt="Капучино з візерунком"></div>
+    </article>
+    <article class="feature reveal">
+      <h3><span>02</span>Затишне місце</h3>
+      <div class="pic"><img data-img="coffee-12" alt="Бариста наливає молоко"></div>
+    </article>
+    <article class="feature reveal">
+      <h3><span>03</span>Зручне розташування</h3>
+      <div class="pic"><img data-img="coffee-13" alt="Кавомашина готує еспресо"></div>
+    </article>
+  </section>
+
+  <section class="story" id="about">
+    <div class="story__img reveal"><img data-img="coffee-44" alt="Кава в нашій кав'ярні"></div>
+    <div class="story__text reveal">
+      <small>Наша історія</small>
+      <h2>Давайте познайомимося ближче</h2>
+      <p>Історія нашої кав'ярні сягає корінням майже у <b>сторічну давнину</b>. Колись прадідусь Максим втік через репресію в Канаду. Однак тамтешній клімат не підходив для його хворих суглобів, тому він вирішив переїхати в Бразилію. Там він працював на кавових плантаціях і кава стала його крашем.</p>
+      <p>Пізніше секрети <b>найкращого обжарювання і приготування</b> кави передавалися в сімейному колі. Тепер ви можете куштувати каву, яка приготовлена за старовинними рецептами і насолоджуватися її смаком та ароматом.</p>
+      <p>Ласкаво просимо розділити насолоду справжньої кави!</p>
+    </div>
+  </section>
+
+  <section class="wrap menu" id="menu">
+    <a class="menu__item reveal" href="#booking"><img data-img="espresso" alt="Еспрессо"><span>Еспрессо</span></a>
+    <a class="menu__item reveal" href="#booking"><img data-img="late-coktail" alt="Американо"><span>Американо</span></a>
+    <a class="menu__item reveal" href="#booking"><img data-img="late" alt="Лате"><span>Лате</span></a>
+    <a class="menu__item reveal" href="#booking"><img data-img="capuchino" alt="Капучіно"><span>Капучіно</span></a>
+  </section>
+</main>
+
+<div id="booking"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
